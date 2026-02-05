@@ -31,6 +31,24 @@ The only truly secure all-in-one AI platform for your company. Give everyone acc
 
 ---
 
+## 🌟 Open Source
+
+### 🔧 [bast](https://github.com/bastio-ai/bast) — AI-Powered Terminal Assistant
+Open-source CLI that brings security to AI-powered terminal operations. Describe tasks in plain English, get shell commands instantly. Features automatic PII redaction, jailbreak protection, and integrates with Bastio AI Security Gateway.
+
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat&logo=go&logoColor=white)
+![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)
+[![GitHub](https://img.shields.io/github/stars/bastio-ai/bast?style=social)](https://github.com/bastio-ai/bast)
+
+### 🧠 [embedding-service](https://github.com/dsjacobsen/embedding-service) — Vector Embedding API
+High-performance FastAPI service for semantic search. Uses the multilingual-e5-large model with async inference, FP16 GPU acceleration, query caching, and request coalescing for optimal throughput.
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)
+[![GitHub](https://img.shields.io/github/stars/dsjacobsen/embedding-service?style=social)](https://github.com/dsjacobsen/embedding-service)
+
+---
+
 ## 🔧 What I Work With
 
 **Languages:** Go, Python, TypeScript, PHP, JavaScript  
